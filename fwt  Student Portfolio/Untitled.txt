@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portfolio</title>
+
+    <style>
+        body{
+            font-family: Arial;
+        }
+
+        .photo{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        table{
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th, td{
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th{
+            background: lightgray;
+        }
+
+        a{
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Portfolio</h1>
+
+    <!-- Profile Photo -->
+    <img src="profile.jpg" class="photo" alt="Profile Photo">
+
+    <h2>John Doe</h2>
+    <p>Email: johndoe@gmail.com</p>
+
+    <h3>Academic Details</h3>
+
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Institute</th>
+            <th>Year</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>B.Tech</td>
+            <td>ABC College</td>
+            <td>2022</td>
+            <td>8.2 CGPA</td>
+        </tr>
+
+        <tr>
+            <td>HSC</td>
+            <td>XYZ Jr. College</td>
+            <td>2020</td>
+            <td>82%</td>
+        </tr>
+
+        <tr>
+            <td>SSC</td>
+            <td>LMN School</td>
+            <td>2018</td>
+            <td>90%</td>
+        </tr>
+    </table>
+
+    <h3>Social Media Links</h3>
+    <a href="https://www.linkedin.com">LinkedIn</a>
+    <a href="https://github.com">GitHub</a>
+    <a href="https://instagram.com">Instagram</a>
+
+</body>
+</html>

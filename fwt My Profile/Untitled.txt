@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+
+<body>
+
+    <h1>My Profile</h1>
+
+    <!-- Photo -->
+    <img src="myphoto.jpg" alt="My Photo" width="150" height="150">
+
+    <!-- Contact Details -->
+    <h2>Contact Details</h2>
+    <p>
+        Name: John Doe <br>
+        Email: johndoe@gmail.com <br>
+        Phone: +91 9876543210 <br>
+        Address: Pune, Maharashtra
+    </p>
+
+    <!-- Hobbies -->
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Reading Books</li>
+        <li>Playing Football</li>
+        <li>Travelling</li>
+        <li>Listening to Music</li>
+    </ul>
+
+    <!-- Educational Background -->
+    <h2>Educational Background</h2>
+    <p>I have completed my education as follows:</p>
+
+    <ol>
+        <li><b>SSC (10th)</b> - LMN School - 2018</li>
+        <li><b>HSC (12th)</b> - XYZ Junior College - 2020</li>
+        <li><b>Graduation</b> - B.Tech (CSE), ABC Institute - 2024</li>
+    </ol>
+
+</body>
+</html>

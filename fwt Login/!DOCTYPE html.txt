@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        .login-box{
+            width: 300px;
+            margin: 80px auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+
+        input[type="text"],
+        input[type="password"]{
+            width: 95%;
+            padding: 6px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"]{
+            margin-top: 15px;
+            width: 100%;
+            padding: 8px;
+        }
+    </style>
+
+    <script>
+        function checkLogin(){
+            // correct username and password
+            var correctUser = "student";
+            var correctPass = "12345";
+
+            // values entered by user
+            var u = document.getElementById("username").value;
+            var p = document.getElementById("password").value;
+
+            if(u === correctUser && p === correctPass){
+                alert("Login successful!");
+            } else {
+                alert("Incorrect username or password.");
+            }
+
+            // prevent actual form submission / page reload
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <form onsubmit="return checkLogin();">
+            <label>Username:</label>
+            <input type="text" id="username" required>
+
+            <label>Password:</label>
+            <input type="password" id="password" required>
+
+            <input type="submit" value="Login">
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Responsive Webpage</title>
+
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial;
+        }
+
+        /* Header */
+        .header{
+            background: #4b7bec;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Content */
+        .content{
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        .footer{
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px){
+            .content{
+                font-size: 16px;
+                padding: 15px;
+            }
+            .header, .footer{
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>My Responsive Webpage</h1>
+    </div>
+
+    <div class="content">
+        <h2>Welcome</h2>
+        <p>
+            This is a simple responsive webpage example.  
+            Resize the browser window to see how the layout adjusts on mobile screens.
+        </p>
+        <p>
+            The text becomes smaller and padding reduces on small devices to maintain readability.
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 My Website</p>
+    </div>
+
+</body>
+</html>

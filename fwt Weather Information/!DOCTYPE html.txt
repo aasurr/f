@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Information</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #e3f2fd;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .weather-box{
+            width: 300px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color: #1565c0;
+        }
+
+        .temp{
+            font-size: 40px;
+            font-weight: bold;
+            color: #0d47a1;
+        }
+
+        .condition{
+            font-size: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Weather Information</h1>
+
+    <div class="weather-box">
+        <h2>City: Mumbai</h2>
+
+        <p class="temp">28°C</p>
+
+        <p class="condition">Sunny</p>
+    </div>
+
+</body>
+</html>

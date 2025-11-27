@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Resume</title>
+</head>
+
+<body>
+
+    <h1>My Resume</h1>
+
+    <!-- Personal Information -->
+    <h2>Personal Information</h2>
+    <p>
+        Name: John Doe <br>
+        Email: johndoe@gmail.com <br>
+        Phone: +91 9876543210 <br>
+        Address: Pune, Maharashtra
+    </p>
+
+    <!-- Academic Qualifications -->
+    <h2>Academic Qualifications</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Course</th>
+            <th>Institute</th>
+            <th>Year</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>B.Tech (CSE)</td>
+            <td>ABC Institute</td>
+            <td>2024</td>
+            <td>8.2 CGPA</td>
+        </tr>
+
+        <tr>
+            <td>HSC (12th)</td>
+            <td>XYZ Junior College</td>
+            <td>2020</td>
+            <td>82%</td>
+        </tr>
+
+        <tr>
+            <td>SSC (10th)</td>
+            <td>LMN School</td>
+            <td>2018</td>
+            <td>90%</td>
+        </tr>
+    </table>
+
+    <!-- Achievements -->
+    <h2>Achievements</h2>
+    <ul>
+        <li>Won 1st prize in Coding Competition</li>
+        <li>Represented college in Football Tournament</li>
+        <li>Completed Online Web Development Course</li>
+    </ul>
+
+    <!-- Extra Section (Optional) -->
+    <h2>Skills</h2>
+    <ol>
+        <li>HTML & CSS Basics</li>
+        <li>Python Programming</li>
+        <li>Problem Solving</li>
+    </ol>
+
+</body>
+</html>

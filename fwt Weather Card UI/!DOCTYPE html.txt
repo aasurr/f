@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Card UI</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #e3f2fd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card{
+            width: 300px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .city{
+            font-size: 22px;
+            font-weight: bold;
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+
+        .temp{
+            font-size: 45px;
+            font-weight: bold;
+            color: #1565c0;
+            margin: 10px 0;
+        }
+
+        .condition{
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .icon{
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <!-- Weather Icon -->
+        <div class="icon">☀</div>
+
+        <!-- City Name -->
+        <div class="city">Pune</div>
+
+        <!-- Temperature -->
+        <div class="temp">30°C</div>
+
+        <!-- Condition -->
+        <div class="condition">Sunny</div>
+    </div>
+
+</body>
+</html>

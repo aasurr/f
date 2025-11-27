@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Homepage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #f4f4f4;
+        }
+
+        .container{
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        /* Header */
+        .header{
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+        .nav{
+            background: #34495e;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .nav a{
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .nav a:hover{
+            background: #2c3e50;
+        }
+
+        /* Banner Image */
+        .banner{
+            margin-top: 10px;
+        }
+
+        .banner img{
+            width: 100%;
+            height: auto;       /* responsive image */
+            display: block;
+        }
+
+        /* Main Content: two columns on desktop */
+        .main{
+            display: flex;
+            margin-top: 15px;
+            gap: 15px;
+        }
+
+        .about, .departments{
+            background: white;
+            padding: 15px;
+            flex: 1;
+        }
+
+        .about h2, .departments h2{
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        /* Footer */
+        .footer{
+            margin-top: 15px;
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px){
+            .header h1{
+                font-size: 22px;
+            }
+
+            .main{
+                flex-direction: column;   /* stack sections on small screens */
+            }
+
+            .about, .departments{
+                font-size: 14px;         /* smaller text on mobile */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>ABC College of Engineering</h1>
+        <p>Welcome to the official college homepage</p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Departments</a>
+        <a href="#">Admissions</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Banner Image -->
+    <div class="banner">
+        <!-- Use any campus image file like campus.jpg in same folder -->
+        <img src="campus.jpg" alt="College Campus">
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <!-- About Section -->
+        <div class="about">
+            <h2>About Our College</h2>
+            <p>
+                ABC College of Engineering is a premier institute offering quality
+                education in engineering and technology. Our campus provides a
+                student-friendly environment, experienced faculty, and modern labs.
+            </p>
+            <p>
+                We focus on holistic development, encouraging students to participate
+                in technical, cultural, and sports activities.
+            </p>
+        </div>
+
+        <!-- Departments Section -->
+        <div class="departments">
+            <h2>Departments</h2>
+            <ul>
+                <li>Computer Science and Engineering</li>
+                <li>Electronics and Telecommunication</li>
+                <li>Mechanical Engineering</li>
+                <li>Civil Engineering</li>
+                <li>Electrical Engineering</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2025 ABC College of Engineering | All Rights Reserved</p>
+    </div>
+
+</div>
+
+</body>
+</html>
